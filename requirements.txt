@@ -1,0 +1,18 @@
+absl-py 
+annotated-types
+anyio
+appnope
+argon2-cffi
+numpy>=1.21
+scipy
+scikit-learn
+matplotlib
+pandas
+gpflow
+tensorflow
+ucimlrepo
+
+# Optional / useful (for some demos)
+scipy
+seaborn
+joblib

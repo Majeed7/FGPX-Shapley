@@ -1,0 +1,48 @@
+# Ignore everything by default, then un-ignore key files/folders we want to keep
+/*
+
+# Keep repository metadata and these important files
+!.gitignore
+!README.md
+!requirements.txt
+
+# Keep demos and the main SHOGP file at repo root
+!/demo.py
+!/demo.ipynb
+!/demo_energy.ipynb
+!/demo*.ipynb
+!/SHOGP.py
+
+# Keep the `oak` package directory (required by `SHOGP.py`)
+!/oak/
+!/oak/**
+
+# Ignore common virtual envs and local build artefacts
+/.venv/
+venv/
+env/
+
+# Ignore backups, large datasets, results and trained models
+/backup/
+/bashfiles/
+/lib/
+/trained_models/
+/trainedmodel/
+/results/
+/outputs/
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
